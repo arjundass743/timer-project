@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FocusPulse — Smart Study Timer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>FocusPulse</h1>
+    <p class="subtitle">Pomodoro timer with distraction insights</p>
+
+    <div class="modes">
+      <button data-mins="25" class="active">Focus (25m)</button>
+      <button data-mins="5">Short Break (5m)</button>
+      <button data-mins="15">Long Break (15m)</button>
+    </div>
+
+    <div id="display" class="timer">25:00</div>
+
+    <div class="controls">
+      <button id="startBtn">Start</button>
+      <button id="pauseBtn">Pause</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+
+    <section class="log-box">
+      <h2>Log a Distraction</h2>
+      <div class="reasons">
+        <button class="reason">Phone</button>
+        <button class="reason">Tired</button>
+        <button class="reason">Stuck</button>
+        <button class="reason">Noise</button>
+      </div>
+      <ul id="logList"></ul>
+      <button id="exportBtn" class="secondary">Copy Markdown Report</button>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
